@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-session-isolation — namespace isolation inventory.
 //!
 //! Reads /proc/<pid>/ns/* symlinks to determine which
