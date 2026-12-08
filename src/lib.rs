@@ -84,12 +84,15 @@ pub fn self_and_init() -> (NsInfo, NsInfo) {
     (me, init)
 }
 
-/// Isolation verdict for a pid.
+/// Isolation verdict for a pid (vs init).
 pub fn verdict(pid: u32) -> String {
-    let (me, init) = self_and_init();
-    if me.pid == 0 {
+    let init = inspect(1).filter(|i| !i.namespaces.is_empty());
+    let Some(me) = inspect(pid) else {
         return "cannot inspect".into();
-    }
+    };
+    let Some(init) = init else {
+        return "init unreadable; cannot compare".into();
+    };
     let n = me.isolated_count(&init);
     if n == 0 {
         "shares all namespaces with init (host context)".into()
