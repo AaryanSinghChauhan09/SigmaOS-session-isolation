@@ -1,6 +1,6 @@
 ---
 name: sigmaos-session-isolation-maintenance
-description: Maintain SigmaOS-session-isolation (system): session isolation
+description: "Maintain SigmaOS-session-isolation (system): session isolation"
 ---
 
 # SigmaOS-session-isolation Maintenance & Parity Skill
