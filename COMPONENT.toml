@@ -7,7 +7,7 @@ description = "session isolation"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-session-isolation"]
 depends_on = []
 
 [maturity]
