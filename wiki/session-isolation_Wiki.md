@@ -4,7 +4,7 @@ session isolation
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-session-isolation`
 - **Maturity:** Implemented
 - **Language:** rust
 
