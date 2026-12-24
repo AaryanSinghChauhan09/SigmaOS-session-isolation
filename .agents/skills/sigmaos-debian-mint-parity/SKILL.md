@@ -10,7 +10,7 @@ Apply this skill when aligning `SigmaOS-session-isolation` (`Live Image, Install
 ## 1. Domain Parity Benchmarks (Internal Reference Only)
 
 - **Debian Benchmark:** Debian `live-build`, `mmdebstrap`, `debian-installer` `preseed.cfg`, and `trixie` suite pinning
-- **Linux Mint Benchmark:** Linux Mint `live-installer`, `mintwelcome`, `mintlocale`, and `mintstick` guided user experience
+- **Linux Mint Benchmark:** Linux Mint `live-installer`/`mintstick`, Pop!_OS `popsicle`/recovery refresh, and Bodhi minimal low-RAM live profile
 - **Contract:** `provides`: `sigmaos-session-isolation` · `depends_on`: none
 
 ## 2. Packaging, FHS & Identity Rules
